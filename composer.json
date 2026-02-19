@@ -1,7 +1,7 @@
 {
   "name": "dcandido/code-sniffer",
   "description": "CodeSniffer.",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "license": "MIT",
   "require": {
     "squizlabs/php_codesniffer": "^3.6"
